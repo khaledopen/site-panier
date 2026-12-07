@@ -24,3 +24,27 @@ nav{gap:24px}
 .footer-top{flex-wrap:wrap}
 .footer-top>div a{padding:5px 0}
 @media(max-width:700px){.hero-copy>p{max-width:100%}.values{gap:16px}.values>span{line-height:1.6}.hero-visual{width:100%}.hero-actions{gap:12px}.product-image,.product:nth-child(2) .product-image{height:320px;border-radius:0}.footer-top{grid-template-columns:1fr}.footer-top .brand,.footer-contact{grid-column:auto}.announcement{line-height:1.7}.hero-note{line-height:1.6}.brand small{font-size:9px;letter-spacing:2px}.hero-visual .arch{height:380px}.image-label span{font-size:11px}}
+
+/* Vœux d'accueil : une entrée lumineuse, sans bloquer la navigation. */
+.ramadan-greeting{position:relative;isolation:isolate;overflow:hidden;background:#032e25;color:#faf7ef;text-align:center;padding:74px 24px 64px;border-bottom:1px solid #d4af3738}
+.greeting-sky{position:absolute;inset:0;z-index:-1;pointer-events:none;background:radial-gradient(ellipse at 50% 32%,#b89b3d1c,transparent 65%)}
+.greeting-crescent{position:absolute;width:240px;height:240px;right:8%;top:65px;opacity:.2;filter:drop-shadow(0 0 26px #e9cf8c70);transform:rotate(-12deg);animation:greeting-moon-arrival 2.2s ease-out both}
+.greeting-orbit{position:absolute;left:50%;top:50%;border:1px solid #d8bd7620;border-radius:50%;transform:translate(-50%,-50%)}
+.greeting-orbit-outer{width:860px;height:860px}.greeting-orbit-inner{width:740px;height:740px;border-style:dashed;opacity:.55}
+.greeting-star{position:absolute;left:var(--star-x);top:var(--star-y);color:#e2c583;font-size:12px;opacity:.35;animation:greeting-starlight 2.6s ease-in-out var(--star-delay) 2}
+.greeting-star:nth-of-type(3n){font-size:20px;opacity:.55}
+.greeting-content{position:relative;max-width:950px;margin:auto}
+.greeting-signature{font-size:12px;letter-spacing:3.5px;color:#ddc591;line-height:1.7}
+.greeting-arabic{font-family:Georgia,serif;font-size:39px;color:#e5cc91;margin:24px 0 12px;line-height:1.5}
+.ramadan-greeting h2{font-size:clamp(42px,5.7vw,82px);line-height:1.07;letter-spacing:-1px;text-wrap:balance}
+.ramadan-greeting h2 em{color:#edcf8d;display:block;font-size:1.3em;margin-top:3px}
+.greeting-message{margin:26px auto 0;max-width:560px}
+.greeting-message p{font-size:18px;line-height:1.8;color:#e0e5d8;text-wrap:balance}
+.greeting-rule{display:block;width:45px;height:1px;background:#d4af3780;margin:22px auto}
+.greeting-message .greeting-closing{font-family:'Cormorant Garamond',Georgia,serif;font-size:25px;line-height:1.35;color:#dccda9;font-style:italic}
+.greeting-link{display:inline-flex;align-items:center;justify-content:center;gap:16px;font-size:14px;margin-top:30px;min-height:48px;padding:10px 8px;border-bottom:1px solid #bca76a80;color:#ead09a;transition:color .2s,background .2s}
+.greeting-link:hover{color:#fff5d8;background:#ffffff08}.greeting-link svg{flex-shrink:0}
+@keyframes greeting-moon-arrival{from{opacity:0;transform:translateY(25px) rotate(-25deg)}to{opacity:.2;transform:translateY(0) rotate(-12deg)}}
+@keyframes greeting-starlight{0%,100%{opacity:.3;transform:scale(.8)}50%{opacity:.85;transform:scale(1.1)}}
+@media(max-width:700px){.ramadan-greeting{padding:46px 23px 42px}.greeting-signature{font-size:10px;letter-spacing:2.1px}.greeting-arabic{font-size:32px;margin:18px 0 14px}.greeting-message p{font-size:16px;line-height:1.8}.greeting-message .greeting-closing{font-size:24px}.greeting-crescent{width:160px;height:160px;right:-34px;top:40px}.greeting-orbit-outer{width:580px;height:580px}.greeting-orbit-inner{width:500px;height:500px}.greeting-link{font-size:13px;gap:12px;margin-top:22px}.greeting-break{display:none}}
+@media(prefers-reduced-motion:reduce){.greeting-star,.greeting-crescent{animation:none}.greeting-link{transition:none}}
