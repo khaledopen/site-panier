@@ -27,9 +27,9 @@ Modifier `src/config.js` :
 - Le logo typographique est dans le composant App (`src/main.jsx`).
 - Mettre à jour aussi les métadonnées de `index.html` et les mentions de marque dans les textes.
 
-Les trois photographies de paniers alimentaires Ramadan sont hébergées localement dans `public/images/`. Elles montrent des denrées alimentaires et ne comportent aucun prix ajouté. Ce sont des références illustratives, pas les compositions exactes vendues. Sources : `public/images/CREDITS.md`. Remplacer leurs URL par les photographies définitives des trois paniers, de préférence des fichiers WebP locaux dans `public/images/`. Confirmer les produits et quantités avant publication. Les frais, zones, délais de livraison et moyens de paiement ne sont pas inventés.
+Les trois visuels des paniers sont des créations originales réalisées avec image_gen pour ce site, sans image de référence externe. Ils sont hébergés dans `public/images/`, sans prix ni texte publicitaire. Ils illustrent les offres ; ils ne constituent pas des photographies contractuelles des paniers vendus. Prompts et provenance : `public/images/PROMPTS.md` et `public/images/CREDITS.md`.
 
-Les polices Google Fonts et photographies Unsplash nécessitent un accès réseau. Pour une production entièrement autonome, héberger ces ressources localement.
+Les polices Google Fonts nécessitent un accès réseau. Les images sont toutes locales. Pour une production entièrement autonome, héberger aussi les polices localement.
 
 ## Fonctionnement
 

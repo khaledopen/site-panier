@@ -1,9 +1,9 @@
-# Sources des photographies de paniers alimentaires Ramadan
+# Visuels originaux Maison Hilal
 
-Photos illustratives de denrées, sans prix ajouté. Les images ne garantissent ni marques ni quantités des offres Maison Hilal.
+Les trois images ont été créées pour ce projet avec le générateur intégré image_gen, sans photographie de référence ni image tierce. Elles illustrent des compositions ; ce ne sont pas des photographies de produits réels.
 
-- ramadan-essentiel.jpg : https://www.cotizup.com/panier-maroc-ramadan-2021
-- ramadan-generosite.jpg : https://fr.le360.ma/economie/consommation-les-prix-des-produits-alimentaires-toujours-en-hausse-76774/
-- ramadan-prestige.jpg : https://alkhairr.qa/ar/activity?page=2
+- ramadan-essentiel.jpg : panier en osier, riz, sucre, lait en poudre, huile, dattes et thé ; fond ivoire.
+- ramadan-generosite.jpg : panier rectangulaire, riz, sucre, lait, huile, dattes et thé ; fond ivoire et table en bois.
+- ramadan-prestige.jpg : panier avec anse et ruban émeraude, riz, sucre, lait en poudre, huile, dattes, thé et miel ; fond vert profond.
 
-Les sources originales conservent leurs droits. Remplacer ces références illustratives par les photos propres à la boutique pour un catalogue exact.
+Contraintes communes : composition photoréaliste originale, articles visibles, emballages anonymes, aucun prix, texte promotionnel, logo, chocolat ou fleur. Les JPEG de diffusion sont compressés à qualité 88.
