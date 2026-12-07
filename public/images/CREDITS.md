@@ -1,7 +1,9 @@
-# Crédits photographiques
+# Sources des photographies de paniers alimentaires Ramadan
 
-Photographies réelles de paniers cadeaux, illustratives ; elles ne représentent pas les compositions garanties des offres.
+Photos illustratives de denrées, sans prix ajouté. Les images ne garantissent ni marques ni quantités des offres Maison Hilal.
 
-- panier-essentiel.webp : Ichsan Chairul, Unsplash — https://unsplash.com/photos/3GaPPzw_N2s — https://unsplash.com/license
-- panier-generosite.jpg : Pexels, photo 20699854 — https://www.pexels.com/photo/close-up-of-a-gift-basket-with-treats-20699854/ — https://www.pexels.com/license/
-- panier-prestige.jpg : Ravi Roshan, Pexels — https://www.pexels.com/photo/elegant-floral-gift-basket-for-celebrations-30770345/ — https://www.pexels.com/license/
+- ramadan-essentiel.jpg : https://www.cotizup.com/panier-maroc-ramadan-2021
+- ramadan-generosite.jpg : https://fr.le360.ma/economie/consommation-les-prix-des-produits-alimentaires-toujours-en-hausse-76774/
+- ramadan-prestige.jpg : https://alkhairr.qa/ar/activity?page=2
+
+Les sources originales conservent leurs droits. Remplacer ces références illustratives par les photos propres à la boutique pour un catalogue exact.
