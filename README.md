@@ -21,13 +21,13 @@ Sur Vercel : importer le dépôt, sélectionner Vite, commande `npm run build`, 
 ## Configuration avant ouverture commerciale
 
 Modifier `src/config.js` :
-- `WHATSAPP_NUMBER` : numéro international réel, uniquement des chiffres, sans + ni espaces. La valeur initiale `225XXXXXXXXXX` désactive volontairement la redirection et affiche une explication ; aucune commande ne peut être envoyée tant que ce numéro n’est pas renseigné.
+- `WHATSAPP_NUMBER` : numéro international réel, uniquement des chiffres, sans + ni espaces. Numéro configuré : `2250141816002` (Côte d’Ivoire).
 - `shop.name`, `shop.delivery`, `shop.socials` (tableau `{ label, url }`). Le nom Maison Hilal est une proposition à remplacer ou valider.
 - `products` : noms, prix, compositions, images et textes alternatifs. Le message WhatsApp reprend automatiquement le nom et le prix.
 - Le logo typographique est dans le composant App (`src/main.jsx`).
 - Mettre à jour aussi les métadonnées de `index.html` et les mentions de marque dans les textes.
 
-Les photographies Unsplash sont des photographies d’ambiance, signalées comme telles : elles ne représentent pas des paniers réels. Remplacer leurs URL par les photographies définitives des trois paniers, de préférence des fichiers WebP locaux dans `public/images/`. Confirmer les produits et quantités avant publication. Les frais, zones, délais de livraison et moyens de paiement ne sont pas inventés.
+Les trois photographies de paniers cadeaux sont hébergées localement dans `public/images/`. Ce sont de vraies photographies illustratives, et non les compositions exactes vendues. Sources et licences : `public/images/CREDITS.md`. Remplacer leurs URL par les photographies définitives des trois paniers, de préférence des fichiers WebP locaux dans `public/images/`. Confirmer les produits et quantités avant publication. Les frais, zones, délais de livraison et moyens de paiement ne sont pas inventés.
 
 Les polices Google Fonts et photographies Unsplash nécessitent un accès réseau. Pour une production entièrement autonome, héberger ces ressources localement.
 
