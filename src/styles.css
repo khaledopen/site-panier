@@ -48,3 +48,6 @@ nav{gap:24px}
 @keyframes greeting-starlight{0%,100%{opacity:.3;transform:scale(.8)}50%{opacity:.85;transform:scale(1.1)}}
 @media(max-width:700px){.ramadan-greeting{padding:46px 23px 42px}.greeting-signature{font-size:10px;letter-spacing:2.1px}.greeting-arabic{font-size:32px;margin:18px 0 14px}.greeting-message p{font-size:16px;line-height:1.8}.greeting-message .greeting-closing{font-size:24px}.greeting-crescent{width:160px;height:160px;right:-34px;top:40px}.greeting-orbit-outer{width:580px;height:580px}.greeting-orbit-inner{width:500px;height:500px}.greeting-link{font-size:13px;gap:12px;margin-top:22px}.greeting-break{display:none}}
 @media(prefers-reduced-motion:reduce){.greeting-star,.greeting-crescent{animation:none}.greeting-link{transition:none}}
+
+/* Déclencher les vœux lorsque la fin de page devient visible. */
+.ramadan-greeting:not(.is-visible) .greeting-star,.ramadan-greeting:not(.is-visible) .greeting-crescent{animation-play-state:paused}

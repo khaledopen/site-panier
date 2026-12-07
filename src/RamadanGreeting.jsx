@@ -1,14 +1,17 @@
-import {motion, useReducedMotion} from 'motion/react';
-import {ArrowDown} from 'lucide-react';
+import {useRef} from 'react';
+import {motion, useReducedMotion, useInView} from 'motion/react';
+import {ArrowUp} from 'lucide-react';
 
 export default function RamadanGreeting() {
   const reduced = useReducedMotion();
+  const sectionRef = useRef(null);
+  const visible = useInView(sectionRef, {once: true, amount: .15});
   const enter = (delay = 0) => ({
     initial: reduced ? false : {opacity: 0, y: 18},
-    animate: {opacity: 1, y: 0},
+    animate: reduced || visible ? {opacity: 1, y: 0} : {opacity: 0, y: 18},
     transition: {duration: .9, delay: reduced ? 0 : delay, ease: [.22, 1, .36, 1]},
   });
-  return <section className="ramadan-greeting" aria-labelledby="ramadan-wish">
+  return <section ref={sectionRef} className={`ramadan-greeting${visible ? " is-visible" : ""}`} aria-labelledby="ramadan-wish">
     <div className="greeting-sky" aria-hidden="true">
       <div className="greeting-orbit greeting-orbit-outer"/>
       <div className="greeting-orbit greeting-orbit-inner"/>
@@ -27,7 +30,7 @@ export default function RamadanGreeting() {
         <span className="greeting-rule" aria-hidden="true"/>
         <p className="greeting-closing">De la paix dans chaque foyer.<br/>De la générosité à chaque table.</p>
       </motion.div>
-      <motion.a {...enter(.9)} className="greeting-link" href="#paniers">Partageons la beauté de ce mois <ArrowDown size={18} aria-hidden="true"/></motion.a>
+      <motion.a {...enter(.9)} className="greeting-link" href="#paniers">Partageons la beauté de ce mois <ArrowUp size={18} aria-hidden="true"/></motion.a>
     </div>
   </section>;
 }
